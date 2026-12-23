@@ -1,0 +1,16 @@
+{
+  "name": "binhtool90",
+  "version": "1.0.0",
+  "private": true,
+  "main": "b52md5.js",
+  "scripts": {
+    "start": "node b52md5.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
