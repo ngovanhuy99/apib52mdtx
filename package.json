@@ -1,0 +1,16 @@
+{
+  "name": "b52-gop",
+  "version": "1.0.0",
+  "private": true,
+  "main": "b52_gop.js",
+  "scripts": {
+    "start": "node b52_gop.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "fastify": "^5.0.0",
+    "ws": "^8.18.0"
+  }
+}
