@@ -1,0 +1,16 @@
+{
+  "name": "b52-tuanx3000",
+  "version": "1.0.0",
+  "private": true,
+  "main": "b52_tuanx3000.js",
+  "scripts": {
+    "start": "node b52_tuanx3000.js"
+  },
+  "dependencies": {
+    "fastify": "^5.0.0",
+    "ws": "^8.18.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
